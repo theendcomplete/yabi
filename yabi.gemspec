@@ -29,6 +29,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'i18n', '>= 1.6', '< 2'
 
   spec.add_development_dependency 'rspec', '~> 3.13'
-  spec.add_development_dependency 'rubocop', '~> 1.92'
-  spec.add_development_dependency 'rubocop-rspec', '~> 3.10'
+  spec.add_development_dependency 'rubocop', '~> 1.93'
+  spec.add_development_dependency 'rubocop-rspec', '~> 3.11'
 end

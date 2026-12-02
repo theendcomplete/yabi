@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-02
+- Updated runtime and development gems (`dry-logic`, `dry-monads`, `dry-schema`, `dry-types`, `rspec`, `rubocop ~> 1.93`, `rubocop-rspec ~> 3.11`).
+- CI: added `ruby-head` to the test matrix (with `continue-on-error`).
+
 ## 0.2.0 - 2026-10-27
 - **Breaking:** require Ruby >= 3.3 (3.1 and 3.2 are EOL; current dry-rb releases need 3.3+).
 - Updated development dependencies: rspec ~> 3.13, rubocop ~> 1.92, rubocop-rspec ~> 3.10.
