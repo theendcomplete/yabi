@@ -66,6 +66,7 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
+    prism (2.1.0)
     prism (2.1.0-arm64-darwin)
     prism (2.1.0-x86_64-linux-gnu)
     racc (1.8.1)
@@ -111,6 +112,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-25
+  ruby
   x86_64-linux
 
 DEPENDENCIES
